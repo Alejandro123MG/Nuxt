@@ -47,6 +47,14 @@
               Servicio 3
             </NuxtLink>
           </li>
+          <li>
+            <NuxtLink
+              to="/service4"
+              :style="{ color: 'var(--color-card-text)' }"
+            >
+              Servicio 4
+            </NuxtLink>
+            </li>
         </ul>
       </li>
       <li class="mb-4">
